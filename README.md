@@ -1,12 +1,8 @@
 # 👋 Hi, I'm Abhinav Lowanshi!
 
+![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:7C3AED&height=220&section=header&text=ABHINAV%20LOWANSHI&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Aspiring%20Data%20Analyst%20%7C%20Turning%20Data%20Into%20Insights&descSize=16&descAlignY=58)
 
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/📍-Bhopal,%20India-blue?style=for-the-badge](https://img.shields.io/badge/📍-Bhopal,%20India-blue?style=for-the-badge)" alt="Location"/>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Data%20Analytics-7C3AED?style=for-the-badge](https://img.shields.io/badge/Focus-Data%20Analytics-7C3AED?style=for-the-badge)" alt="Focus"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Always%20Learning-16A34A?style=for-the-badge](https://img.shields.io/badge/Status-Always%20Learning-16A34A?style=for-the-badge)" alt="Status"/>
-\</p>
+📍 **Bhopal, India** · 📊 **Data Analytics** · 🌱 **Always Learning**
 
 ---
 
@@ -14,17 +10,17 @@
 
 Hello! I'm **Abhinav Lowanshi**, an aspiring Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven business decisions.
 
-I enjoy working with datasets, discovering hidden patterns, analyzing business performance, and building interactive dashboards that turn complex information into understandable stories.
+I enjoy exploring datasets, identifying patterns, understanding business performance, and creating dashboards that make information easier to interpret. I am building my analytical and technical skills through hands-on projects and continuous learning.
 
-- 🎓 BA English Literature Graduate (2026) from **Institute for Excellence in Higher Education (IEHE), Bhopal**.
+- 🎓 BA English Literature graduate (2026) from **Institute for Excellence in Higher Education (IEHE), Bhopal**.
 - 📊 Interested in Data Analytics, Business Intelligence, and Data Visualization.
-- 📈 Developing practical analytics projects using Microsoft Excel and Power BI.
-- 🐍 Building programming skills in Python.
-- 🗄️ Learning SQL, Advanced Python, and Generative AI.
-- 🎖️ NCC C Certificate Holder.
+- 📈 Building practical analytics projects using Microsoft Excel and Power BI.
+- 🐍 Developing my programming skills in Python.
+- 🗄️ Learning MySQL, Advanced Python, and Generative AI.
+- 🎖️ NCC C Certificate holder.
 - 🎯 Focused on continuous learning, practical problem-solving, and professional growth.
 
-**My Goal:** To become a skilled Data Analyst who can transform business data into actionable insights.
+**My goal:** To become a skilled Data Analyst who can turn business data into clear, actionable insights.
 
 ---
 
@@ -32,23 +28,23 @@ I enjoy working with datasets, discovering hidden patterns, analyzing business p
 
 ### 📊 Data Analysis & Business Intelligence
 
-\
-
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ### 💻 Programming & Database
 
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### ⚙️ Development Tools
 
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### 🎯 Core Analytics Skills
 
-- Data Cleaning and Data Preparation
+- Data Cleaning and Preparation
 - Exploratory Data Analysis (EDA)
 - Pivot Tables and Pivot Charts
 - Dashboard Development
@@ -64,13 +60,13 @@ I enjoy working with datasets, discovering hidden patterns, analyzing business p
 
 ### 🚗 1. Automotive Retail Data Analytics
 
+![Advanced Excel](https://img.shields.io/badge/Advanced_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![5,000 Records](https://img.shields.io/badge/5,000_Records-2563EB?style=flat-square)
+![27 Columns](https://img.shields.io/badge/27_Columns-64748B?style=flat-square)
 
-\
+An automotive retail analytics project focused on vehicle sales, customer behaviour, product preferences, and dealership performance.
 
-
-An automotive retail analytics project focused on vehicle sales, customer behavior, product preferences, and dealership performance.
-
-**Key Highlights:**
+**Key highlights:**
 
 - Data cleaning and preparation.
 - Development of two interactive dashboards.
@@ -79,95 +75,84 @@ An automotive retail analytics project focused on vehicle sales, customer behavi
 - Pivot Tables, Pivot Charts, and Slicers.
 - KPI tracking and business insights.
 
-🔗 [**View Repository**](https://github.com/abhinavlowanshi04-svg/automotive-retail-data-analytics)
-
----
+🔗 **[View project repository](https://github.com/abhinavlowanshi04-svg/automotive-retail-data-analytics)**
 
 ### 📊 2. Revenue & Profit Business Analytics
 
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![1,000 Orders](https://img.shields.io/badge/1,000_Orders-2563EB?style=flat-square)
+![15 Columns](https://img.shields.io/badge/15_Columns-64748B?style=flat-square)
 
-\
+An Excel-based business analytics project focused on revenue, costs, profitability, regional performance, and sales trends.
 
-
-An Excel-based business analytics project designed to evaluate revenue, costs, profitability, regional performance, and sales trends.
-
-**Key Highlights:**
+**Key highlights:**
 
 - Revenue and cost analysis.
 - Profitability and profit margin analysis.
 - Regional performance comparison.
 - Product category analysis.
-- Online vs. Offline sales analysis.
+- Online vs. offline sales analysis.
 - Interactive dashboards using Pivot Tables, Pivot Charts, and Slicers.
 
-🔗 [**View Repository**](https://github.com/abhinavlowanshi04-svg/excel-business-analytics-project)
+🔗 **[View project repository](https://github.com/abhinavlowanshi04-svg/excel-business-analytics-project)**
 
 ---
 
 ## 🔭 Portfolio Roadmap
 
-I'm continuously expanding my portfolio with practical, business-oriented analytics projects.
+I'm expanding my portfolio with practical, business-oriented analytics projects.
 
-| Project                           | Focus Area                 |
-| --------------------------------- | -------------------------- |
-| 🛒 E-commerce Analytics           | Sales & Customer Behaviour |
-| 📦 Samsung Supply Chain Analytics | Supply Chain & Operations  |
-| 🏨 Hotel Booking Analytics        | Revenue & Booking Analysis |
-| 🏥 Hospital Operations Analytics  | Healthcare Operations      |
-| 🌾 Agriculture Analytics          | Agricultural Data Analysis |
+| Project | Focus Area |
+|---|---|
+| 🛒 E-commerce Analytics | Sales and Customer Behaviour |
+| 📦 Samsung Supply Chain Analytics | Supply Chain and Operations |
+| 🏨 Hotel Booking Analytics | Revenue and Booking Analysis |
+| 🏥 Hospital Operations Analytics | Healthcare Operations |
+| 🌾 Agriculture Analytics | Agricultural Data Analysis |
 
 ---
 
 ## 📚 Currently Learning
 
-
-
-\
-
-
-- Advanced Python programming.
-- SQL queries and database management.
-- Data modelling and Business Intelligence.
-- Advanced data visualization.
-- Generative AI and its applications in analytics.
-- Git and GitHub version control.
+- 🐍 Advanced Python programming.
+- 🗄️ SQL queries and database management with MySQL.
+- 📊 Data modelling and Business Intelligence.
+- 📈 Advanced data visualization and dashboard design.
+- 🤖 Generative AI and its applications in analytics.
+- 🔧 Git and GitHub version control.
 
 ---
 
 ## 📈 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=abhinavlowanshi04-svg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=abhinavlowanshi04-svg\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavlowanshi04-svg&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavlowanshi04-svg\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+![Abhinav's GitHub stats](https://github-readme-stats.vercel.app/api?username=abhinavlowanshi04-svg&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=abhinavlowanshi04-svg&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=abhinavlowanshi04-svg\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavlowanshi04-svg&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=abhinavlowanshi04-svg&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🏆 Contribution Activity
 
-
+![Contribution Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abhinavlowanshi04-svg&theme=tokyo-night&hide_border=true)
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always open to connecting with fellow data enthusiasts, collaborating on interesting projects, learning new technologies, and exploring opportunities in Data Analytics.
+I'm always interested in connecting with fellow data enthusiasts, collaborating on projects, learning new technologies, and exploring opportunities in Data Analytics.
 
-\<p align="center">   \<a href="[https://github.com/abhinavlowanshi04-svg](https://github.com/abhinavlowanshi04-svg)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinavlowanshi04-svg)
 
 ---
 
 ## 💡 My Philosophy
 
-> "Great insights come from asking the right questions and understanding the story behind the data."
+> “Great insights come from asking the right questions and understanding the story behind the data.”
 
-### ⭐ Thanks for visiting my profile!
+### ⭐ Thanks for visiting my GitHub profile!
 
-**Learning | Building | Analysing | Growing**
+**Learning · Building · Analysing · Growing**
 
-
-
+![Footer Banner](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:1D4ED8&height=120&section=footer)

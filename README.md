@@ -1,18 +1,16 @@
 # 👋 Hi, I'm Abhinav Lowanshi!
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abhinav%20Lowanshi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Analyst%20%7C%20Turning%20Data%20Into%20Insights&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Abhinav%20Lowanshi\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Aspiring%20Data%20Analyst%20%7C%20Turning%20Data%20Into%20Insights\&descAlignY=58\&descSize=16)" width="100%" alt="Animated profile banner"/>
-\</p>
+# 👋 Hi, I'm Abhinav Lowanshi!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Business+Intelligence+%26+Data+Visualization;Turning+Raw+Data+Into+Meaningful+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=700\&lines=Aspiring+Data+Analyst;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Business+Intelligence+%26+Data+Visualization;Turning+Raw+Data+Into+Meaningful+Insights)" alt="Typing SVG"/>
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abhinav%20Lowanshi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Data%20Analyst%20%7C%20Turning%20Data%20Into%20Insights&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Abhinav%20Lowanshi\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Aspiring%20Data%20Analyst%20%7C%20Turning%20Data%20Into%20Insights\&descAlignY=58\&descSize=16)" width="100%" alt="Animated profile banner"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/📍-Bhopal,%20India-203A43?style=for-the-badge](https://img.shields.io/badge/📍-Bhopal,%20India-203A43?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Role-Aspiring%20Data%20Analyst-007ACC?style=for-the-badge](https://img.shields.io/badge/Role-Aspiring%20Data%20Analyst-007ACC?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=for-the-badge)"/>
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Business+Intelligence+%26+Data+Visualization;Turning+Raw+Data+Into+Meaningful+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=700\&lines=Aspiring+Data+Analyst;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Business+Intelligence+%26+Data+Visualization;Turning+Raw+Data+Into+Meaningful+Insights)" alt="Typing SVG"/> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Location-Bhopal%2C%20India-203A43?style=for-the-badge](https://img.shields.io/badge/Location-Bhopal%2C%20India-203A43?style=for-the-badge)" alt="Location"/>   \<img src="[https://img.shields.io/badge/Role-Aspiring%20Data%20Analyst-007ACC?style=for-the-badge](https://img.shields.io/badge/Role-Aspiring%20Data%20Analyst-007ACC?style=for-the-badge)" alt="Role"/>   \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=for-the-badge)" alt="Status"/> \</p>
+
+---
+
+
 
 ---
 

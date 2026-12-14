@@ -180,3 +180,4 @@ I'm interested in connecting with recruiters, data professionals, fellow analyst
 **Turning Data Into Insights, and Insights Into Impact.**
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer)
+
